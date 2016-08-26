@@ -57,5 +57,5 @@
  
  ### log
 	import logging
-    logging.debug('get_content: %s' % url)
+	logging.debug('get_content: %s' % url)
     
