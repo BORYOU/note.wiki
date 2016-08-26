@@ -2,7 +2,7 @@
 
 ## Installation
 
-&gt;&gt;&gt; pip install requests
+>>> pip install requests
 
 ## Quick start
 
